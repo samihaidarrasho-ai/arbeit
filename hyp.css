@@ -1,0 +1,119 @@
+*{
+    margin: 5;
+    padding: 3;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+body {
+
+    background-color: rgb(14, 14, 54);
+    color: rgb(12, 165, 165);
+    margin: 1;
+    font-family: sans-serif;
+}
+.menu {
+  max-height: 0;          /* Collapse menu initially */
+  overflow: hidden;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  transition: max-height 0.3s ease; /* Smooth slide animation */
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu-container {
+  position: relative;
+}
+
+.hamburger {
+  cursor: pointer;
+  font-size: 24px;
+}
+
+/* Class to open menu */
+.menu.open {
+  max-height: 500px; /* Big enough to show all items */
+}
+/* Main container */
+.di {
+    background-color: rgb(3, 34, 24);
+    margin: 1rem;
+    display: flex; align-items: center; gap: 20px;
+}
+
+/* Left text */
+.text {
+    text-align: left;
+    display: flex; align-items: center; gap: 20px;
+}
+
+/* Right image/container */
+.img {
+    text-align: right;
+   display: flex; align-items: center; gap: 40px;
+}
+
+/* Dark box */
+.db {
+    background-color: rgb(43, 2, 2);
+    padding: 1rem;
+    margin: 1rem 0;
+  
+ 
+  
+    
+}
+nav{
+  text-align: left;
+}
+aside{
+  text-align: right;
+}
+    
+  
+    
+
+table{
+   
+   background-color: rgb(39, 9, 27);
+   box-shadow: 1cm;
+    border: 3px solid rgb(21, 214, 214); /* optional */
+   color: rgb(10, 65, 19);
+   
+   
+    
+
+}
+td{
+    border: 3px solid black; /* optional */
+}
+th{
+      border: 3px solid black; /* optional */
+}
+.dtim{
+   
+   max-width: 20%;
+    
+   
+}
+
+/* Highlight area */
+.fg {
+    background-color: rgb(21, 214, 214);
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Welt section */
+#welt {
+    background-color: rgb(19, 32, 39);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flexbox;
+    text-align: center;
+}
+
